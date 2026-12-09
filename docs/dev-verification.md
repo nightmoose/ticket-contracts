@@ -1,6 +1,6 @@
 # Verifying Ticket Contracts on the development site
 
-The `ticketgate-selftest` web trigger is **not** in the manifest and is not deployed. It made
+The `ticketgate-selftest` web trigger and its handler file (`src/forge/selftest.ts`) have been removed. That web trigger made
 the app ineligible for the "Runs on Atlassian" program, even when the handler was key-gated.
 Do not add a `webtrigger` module back for production or for a release you intend to share
 with judges.

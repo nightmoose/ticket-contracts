@@ -24,7 +24,9 @@ open model invented an order reference or refund for 32.9% of the ids and amount
 
 ## Status
 
-Work in progress for Codegeist 2026.
+Built for Codegeist 2026 (Apps for Business Teams).
+
+Judges: setup and test steps are in [docs/judge-setup.md](docs/judge-setup.md).
 
 | Part | State |
 |---|---|
@@ -35,7 +37,7 @@ Work in progress for Codegeist 2026.
 | Teamwork Graph connector (write): a provenance document per decision | connected on the dev site; all stored decisions backfilled and read back from the graph; new decisions pushed live (see [docs/teamwork-graph.md](docs/teamwork-graph.md)) |
 | Rovo agent | invokes the actions in Rovo Chat and relays held/written reasons; read-before-propose is enforced with a readId (see [docs/rovo-agent.md](docs/rovo-agent.md)) |
 | External MCP client | verified with `mcp-remote-client` (MIT): all five tools listed; read then a held propose on SUP-6 (see [docs/mcp.md](docs/mcp.md)) |
-| Marketplace and Codegeist drafts | [docs/marketplace-listing.md](docs/marketplace-listing.md) and [docs/submission-draft.md](docs/submission-draft.md) (not submitted) |
+| Marketplace and Codegeist drafts | Marketplace listing submitted for review on 26 Nov 2026 (review ticket ECOHELP-190507). Codegeist submission text is in [docs/submission-draft.md](docs/submission-draft.md). |
 | Privacy policy draft and listing screenshots | [docs/privacy.md](docs/privacy.md); sized assets in [docs/marketplace/](docs/marketplace/README.md) (recapture on production before submit) |
 
 ## Forge modules
@@ -100,6 +102,10 @@ for "Runs on Atlassian." How to verify on the dev site is in
 under Atlassian's terms and are not vendored. Ticket Contracts' own direct dependency is `yaml` (ISC).
 A few packages that come in through the Atlassian packages (`argparse`, Python-2.0; `glob` and
 related, BlueOak-1.0.0) are also not vendored.
+
+## Credits and disclosures
+
+AI coding assistants were used to help write and refactor code, tests and documentation, and to script, record and edit the demo video (screen recordings of the real tools; no AI voice or generated footage), under the author's direction and review. Ticket Contracts makes no Forge LLM calls and has no model or API key of its own: the Rovo agent does the language work on the installed site, and every decision is made by deterministic code.
 
 ## License
 

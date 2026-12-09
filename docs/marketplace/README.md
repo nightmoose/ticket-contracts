@@ -42,3 +42,40 @@ and `explain` / `rovo` / `confirm`) and run `python3 scripts/crop_listing.py`.
 
 A short listing video (under 30 seconds) is recommended and is separate from the
 Codegeist demo video.
+
+## Production screenshots from the demo recordings (9 Dec 2026)
+
+Frames taken with ffmpeg from the finished Codegeist demo recordings of the production
+install (SUP-9 and SUP-10 on https://one-atlas-jgqw.atlassian.net), then sized with
+`scripts/crop_listing.py` and ffmpeg crops. They replace the placeholders above, which are
+left in place. The panel title is **Ticket Contracts** and there is no DEV badge.
+
+Sizes follow
+[Building your presence on Marketplace](https://developer.atlassian.com/platform/marketplace/building-your-presence-on-marketplace/):
+highlight screenshot 1840×900, cropped highlight 580×330.
+
+| Highlight | 1840×900 | 580×330 | Source frame | Caption |
+|---|---|---|---|---|
+| 1. Hold values the ticket never said | [v220-highlight-1-held-1840x900.png](v220-highlight-1-held-1840x900.png) | [v220-highlight-1-held-580x330.png](v220-highlight-1-held-580x330.png) | `shot3_held.mp4` at 44.0 s (SUP-9 panel, yellow "Held: nothing was written" banner) | SUP-9: the agent proposed a 900 USD refund that is not in the ticket. Ticket Contracts held it, so nothing was written. A person can release the passing fields or reject. |
+| 2. Mask personal data before it lands | [v220-highlight-2-masked-1840x900.png](v220-highlight-2-masked-1840x900.png) | [v220-highlight-2-masked-580x330.png](v220-highlight-2-masked-580x330.png) | `shot4_written.mp4` at 12.0 s (SUP-10 panel, blue PII banner, green "written") | SUP-10: a clean proposal was written. The banner shows the ticket contains email, card and phone details, and the evidence snippets show them masked. |
+| 3. Explain every decision | [v220-highlight-3-explain-1840x900.png](v220-highlight-3-explain-1840x900.png) | [v220-highlight-3-explain-580x330.png](v220-highlight-3-explain-580x330.png) | `shot7_graph.mp4` at 1.1 s (SUP-9 panel with held reason and Teamwork Graph reporter list) | SUP-9: the held banner names the failed grounding check, the evidence shows what the ticket says, and "Other tickets from this reporter" is read from Teamwork Graph. |
+
+Extra gallery screenshot (1840×900): [v220-extra-admin-1840x900.png](v220-extra-admin-1840x900.png),
+from `shot8_admin.mp4` at 0.6 s. Jira admin settings, Ticket Contracts admin page: setup
+check, contract editor (`support_ticket@1.0.0`) and the held-proposals queue.
+
+Crop notes:
+
+- Highlights 1 and 3, and the admin extra: `scripts/crop_listing.py --input <dir> --output <dir>`
+  (1840×900 anchored at the top, left offset 40).
+- Highlight 1 cropped 580×330: `--tight highlight-1-held:300,250,1019,580`.
+- Highlight 3 cropped 580×330: `--tight highlight-3-explain:340,0,1019,580`.
+- Highlight 2: the script always anchors the 1840×900 crop of highlight 2 at the bottom,
+  which cut off the "Ticket Contracts" panel title. So highlight 2 was cropped with ffmpeg
+  from the top instead: `crop=1840:900:40:0`, and the 580×330 crop is
+  `crop=1019:580:420:100,scale=580:330`.
+- The shot 4 recording is zoomed for the video, so highlight 2 has no top Jira bar and the
+  right details column is partly cut. Content check: no phone, email or card numbers in the
+  ticket Description are visible in any of these frames (OCR check found none).
+
+Improved listing copy (draft, not submitted): [listing-copy.md](listing-copy.md).

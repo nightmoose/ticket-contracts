@@ -78,7 +78,7 @@ Deploying needs the Forge CLI logged in to an Atlassian developer account:
 Demo data: `JIRA_SITE=... JIRA_EMAIL=... JIRA_TOKEN=... node scripts/seed-demo.mjs SUP` creates the
 fixture tickets in a service project.
 
-The development-only `ticketgate-selftest` web trigger has been removed so the app can qualify
+The development-only `ticketgate-selftest` web trigger and its handler file (`src/forge/selftest.ts`) have been removed so the app can qualify
 for "Runs on Atlassian." How to verify on the dev site is in
 [docs/dev-verification.md](docs/dev-verification.md).
 

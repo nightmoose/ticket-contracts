@@ -32,13 +32,13 @@ Judges: setup and test steps are in [docs/judge-setup.md](docs/judge-setup.md).
 |---|---|
 | Guard core (`src/guard`): contract, grounding and PII checks | done, unit-tested |
 | Write path, held queue, provenance (`src/forge/service.ts`) | done, tested with in-memory fakes |
-| Forge wiring: Rovo agent and actions, `rovo:mcp`, issue panel, admin page, issue-created scan | deployed to a development site; write path and scan verified against real Jira + KVS |
+| Forge wiring: Rovo agent and actions, `rovo:mcp`, issue panel, admin page, issue-created scan | deployed to production; write path and scan verified against real Jira + KVS |
 | Teamwork Graph read (panel: other tickets from this reporter) | deployed and seen in a browser |
 | Teamwork Graph connector (write): a provenance document per decision | connected on the dev site; all stored decisions backfilled and read back from the graph; new decisions pushed live (see [docs/teamwork-graph.md](docs/teamwork-graph.md)) |
 | Rovo agent | invokes the actions in Rovo Chat and relays held/written reasons; read-before-propose is enforced with a readId (see [docs/rovo-agent.md](docs/rovo-agent.md)) |
 | External MCP client | verified with `mcp-remote-client` (MIT): all five tools listed; read then a held propose on SUP-6 (see [docs/mcp.md](docs/mcp.md)) |
-| Marketplace and Codegeist drafts | Marketplace listing submitted for review on 26 Nov 2026 (review ticket ECOHELP-190507). Codegeist submission text is in [docs/submission-draft.md](docs/submission-draft.md). |
-| Privacy policy draft and listing screenshots | [docs/privacy.md](docs/privacy.md); sized assets in [docs/marketplace/](docs/marketplace/README.md) (recapture on production before submit) |
+| Marketplace and Codegeist submission | Marketplace listing submitted for review on 26 Nov 2026 (review ticket ECOHELP-190507). Codegeist submission text is in [docs/submission-draft.md](docs/submission-draft.md). |
+| Privacy policy draft and listing screenshots | [docs/privacy.md](docs/privacy.md); sized assets in [docs/marketplace/](docs/marketplace/README.md) |
 
 ## Forge modules
 

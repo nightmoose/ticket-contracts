@@ -1,11 +1,10 @@
-# Codegeist 2026 submission draft (not submitted)
+# Codegeist 2026 submission (Ticket Contracts)
 
-Draft only. Do not submit on Devpost until Alex reviews this and gives a written go.
 Deadline: Tuesday 22 Dec 2026, 12:00 PM PT (3:00 PM ET). The official rules are at
 https://codegeist2026.devpost.com/rules.
 
-Fill the blanks in square brackets before submitting. Do not mention prices, internal
-company names, or how the app was built, in public materials.
+Do not mention prices, internal company names, or how the app was built, in public
+materials.
 
 ## Form fields
 
@@ -27,7 +26,7 @@ write invented IDs, amounts, or unmasked personal data.
 https://github.com/nightmoose/ticket-contracts
 
 **Demo video (YouTube, public, under 5 minutes):**
-[VIDEO_URL]
+https://youtu.be/aZUjcXkfv5M
 
 **Installation link for judges** (from
 [Start sharing your app](https://developer.atlassian.com/platform/forge/distribute-your-apps/#start-sharing-your-app);
@@ -36,7 +35,7 @@ use the unlicensed **Ticket Contracts (judges)** copy, app id
 Do not paste the signed URL into this repo.
 
 **Marketplace listing or review-ticket link** (only if the listing has been submitted):
-[MARKETPLACE_OR_REVIEW_TICKET_URL]
+https://ecosystem.atlassian.net/browse/ECOHELP-190507
 
 ## Text description
 
@@ -103,8 +102,9 @@ API, and (unused by this app) Forge LLMs available.
    reasons. Earlier held proposals that were later superseded are marked as such.
 6. Optional — MCP tools: in Atlassian Administration → Apps → the site → Connected apps →
    Ticket Contracts → Tools, turn the tools on. Point an MCP client at
-   `https://mcp.atlassian.com/forge/0e5d23f1-5def-4716-bd77-8e05356d98d6` and complete
-   Atlassian sign-in. Call `read-ticket-for-fields` (a development install suffixes names
+   `https://mcp.atlassian.com/forge/3a5a6737-9fce-4787-afed-83907eed9fb9` (that UUID is the
+   app id of the installed app, so use the app id of your own install if it differs) and
+   complete Atlassian sign-in. Call `read-ticket-for-fields` (a development install suffixes names
    with `_development`) then `propose-ticket-fields` with the returned `readId`. A proposal
    without that id is refused and nothing is written. Details are in `docs/mcp.md`.
 7. Optional — Teamwork Graph write: in the same Connected apps screen, open the Connections
@@ -148,12 +148,9 @@ An admin connects the connector once. See `docs/teamwork-graph.md`.
 
 ### Best Marketplace published app
 
-[If the listing or review ticket exists, paste the URL here and keep the sentence below.
-If it does not, either omit this bonus or note that the listing is in progress.]
+https://ecosystem.atlassian.net/browse/ECOHELP-190507
 
-[MARKETPLACE_OR_REVIEW_TICKET_URL]
-
-The listing is drafted in `docs/marketplace-listing.md`. It is a free listing of Ticket
+The listing text is in `docs/marketplace-listing.md`. It is a free listing of Ticket
 Contracts, published by NightMoose (legal entity on Marketplace verification forms:
 NightMoose, Inc.). The review-ticket link is enough for this bonus if the live listing is
 not up yet.
@@ -171,4 +168,4 @@ Suggested shape (tighten to a storyboard later):
 5. A decision document in Teamwork Graph, with no amounts in it.
 6. Close: who it is for, and the install link.
 
-**Video URL:** [VIDEO_URL]
+**Video URL:** https://youtu.be/aZUjcXkfv5M

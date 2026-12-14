@@ -1,9 +1,14 @@
 # External MCP client
 
+Judges who installed the "Ticket Contracts (judges)" copy should use
+`https://mcp.atlassian.com/forge/3a5a6737-9fce-4787-afed-83907eed9fb9`, or the app id of
+their own install. The recorded test below was run against the main app id
+(`0e5d23f1-5def-4716-bd77-8e05356d98d6`).
+
 Ticket Contracts exposes its five actions as MCP tools at:
 
 ```
-https://mcp.atlassian.com/forge/0e5d23f1-5def-4716-bd77-8e05356d98d6
+https://mcp.atlassian.com/forge/3a5a6737-9fce-4787-afed-83907eed9fb9
 ```
 
 The UUID is the Forge app id. A site admin must turn the tools on once in Atlassian

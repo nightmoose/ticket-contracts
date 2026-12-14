@@ -1,8 +1,8 @@
-# Marketplace listing draft (not submitted)
+# Marketplace listing (Ticket Contracts)
 
-Draft only. Do not publish or submit this listing until Alex does so himself. This file is
-the copy and the Alex-only checklist, taken from the live Atlassian docs cited below
-(retrieved 26 Nov 2026).
+The free listing was submitted for review on 26 Nov 2026 (review ticket ECOHELP-190507); it
+is not public yet. This file is the copy and the Alex-only checklist, taken from the live
+Atlassian docs cited below (retrieved 26 Nov 2026).
 
 **Listing name:** Ticket Contracts (16/60 characters)
 
@@ -81,7 +81,7 @@ create a paid plan.
 
 ## Privacy and data handling (for the Privacy & Security tab)
 
-Be exact. This reflects the app as of this draft (no remotes in the manifest, no self-test
+Be exact. This reflects the app as of this listing (no remotes in the manifest, no self-test
 web trigger, no Forge LLM or containers).
 
 **Does the app store End-User Data outside of Atlassian products and services (excluding
@@ -126,16 +126,14 @@ work item or store entries remain. Uninstalling the app removes the app's Forge 
 Issue properties on the work item remain until someone deletes them. When an admin
 disconnects the Teamwork Graph connector, Atlassian deletes the ingested documents.
 
-A draft privacy policy is in [docs/privacy.md](privacy.md). It still needs a public URL
+The privacy policy text is in [docs/privacy.md](privacy.md). It still needs a public URL
 before the listing can be submitted. For the end-user agreement, adopt Atlassian's standard
 customizable agreement (the Bonterms Standard End User Agreement, Version 1.0):
 https://developer.atlassian.com/platform/marketplace/list-customizable-end-user-agreement/
 (agreement text: https://www.atlassian.com/licensing/marketplace/end-user-agreement-v1).
 Opting in on the listing is an Alex-only step.
 
-Placeholder screenshots at the required sizes are in [docs/marketplace/](marketplace/README.md).
-They still show the old TicketGate DEV badge and should be recaptured on the production
-install before submit.
+Listing screenshots at the required sizes are in [docs/marketplace/](marketplace/README.md).
 
 ## Alex-only steps (do not do these in this PR)
 

@@ -30,8 +30,9 @@ API, and (unused by this app) Forge LLMs available.
    reasons. Earlier held proposals that were later superseded are marked as such.
 6. Optional — MCP tools: in Atlassian Administration → Apps → the site → Connected apps →
    Ticket Contracts → Tools, turn the tools on. Point an MCP client at
-   `https://mcp.atlassian.com/forge/0e5d23f1-5def-4716-bd77-8e05356d98d6` and complete
-   Atlassian sign-in. Call `read-ticket-for-fields` (a development install suffixes names
+   `https://mcp.atlassian.com/forge/3a5a6737-9fce-4787-afed-83907eed9fb9` (that UUID is the
+   app id of the installed app, so use the app id of your own install if it differs) and
+   complete Atlassian sign-in. Call `read-ticket-for-fields` (a development install suffixes names
    with `_development`) then `propose-ticket-fields` with the returned `readId`. A proposal
    without that id is refused and nothing is written. Details are in `docs/mcp.md`.
 7. Optional — Teamwork Graph write: in the same Connected apps screen, open the Connections

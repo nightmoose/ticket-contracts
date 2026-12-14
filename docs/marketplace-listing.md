@@ -171,9 +171,8 @@ and [Partner due diligence](https://developer.atlassian.com/platform/marketplace
    above. Add a support contact and a working support URL.
 7. Add branding: the logo and banner in [docs/marketplace/](marketplace/README.md)
    (`logo-144x144.png`, `banner-1120x548.png`), plus screenshots (1840×900) and the three
-   highlight crops (580×330) with captions. Recapture production screenshots if they still
-   show the old TicketGate DEV badge (`python3 scripts/crop_listing.py` after placing
-   captures in `/workspace/ticketgate-verify/prod`). A short demo clip (under 30 seconds
+   highlight crops (580×330) with captions. Production screenshots have been recaptured and
+   no longer show the old TicketGate DEV badge. A short demo clip (under 30 seconds
    on the listing; the Codegeist video is separate and may be up to 5 minutes) is
    recommended.
 8. When submitting, be ready to explain each API scope and to confirm there are no remote

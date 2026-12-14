@@ -133,7 +133,7 @@ security requirement 14). Read-only questions use GET actions and do not.
 ### Best app with Atlassian MCP
 
 A `rovo:mcp` module exposes the same five actions as tools on
-`https://mcp.atlassian.com/forge/0e5d23f1-5def-4716-bd77-8e05356d98d6`. An admin enables
+`https://mcp.atlassian.com/forge/3a5a6737-9fce-4787-afed-83907eed9fb9`. An admin enables
 them per site. An outside MCP client has listed the tools, read SUP-6, and submitted a
 held proposal (invented order reference and amount) that was not written. The repo also
 includes `skill.md` for third-party agents. See `docs/mcp.md`.
